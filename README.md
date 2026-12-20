@@ -4,9 +4,9 @@ Launcher Windows en français, aux couleurs bleu, blanc, rouge.
 
 ## Télécharger
 
-[Télécharger Ozuro Launcher 0.4.67-beta.1 pour Windows](https://github.com/matthieu545/ozuro-launcher-downloads/releases/download/v0.4.67-beta.1/Ozuro-Launcher-0.4.67-beta.1.exe).
+[Télécharger la dernière version d’Ozuro Launcher pour Windows](https://github.com/matthieu545/ozuro-launcher-downloads/releases/latest).
 
-**Version bêta — destinée aux tests.** Le fichier portable suffit ; aucun jeu n'est inclus dans l'EXE. La [page de cette préversion](https://github.com/matthieu545/ozuro-launcher-downloads/releases/tag/v0.4.67-beta.1) contient l'EXE et sa signature .sig ; la notice et l'empreinte SHA-256 sont dans ce dépôt. Les versions précédentes restent dans [Releases](https://github.com/matthieu545/ozuro-launcher-downloads/releases).
+**Version bêta — destinée aux tests.** Le fichier portable suffit ; aucun jeu n'est inclus dans l'EXE. La page de la dernière version contient l'EXE et sa signature .sig. Ce lien mène toujours à la version la plus récente. Les versions précédentes restent dans [Releases](https://github.com/matthieu545/ozuro-launcher-downloads/releases).
 
 ![Bibliothèque Ozuro Launcher](docs/images/launcher.png)
 
