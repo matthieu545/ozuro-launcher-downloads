@@ -16,16 +16,15 @@ Les autres messages ne sont pas traités.
 - En dehors de Discord, ta question n'est envoyée à personne. Elle n'est ni vendue, ni utilisée pour entraîner une IA.
 
 ## Ce qui est gardé
-- Un message que le bot a lu sans que tu t'adresses à lui **n'est jamais gardé**.
-- Si tu t'adresses au bot et que la FAQ n'a pas la réponse, le texte de ta question est gardé pour compléter la FAQ, sans ton nom ni ton identifiant. Les liens, adresses e-mail et adresses IP sont retirés.
+- **Le bot ne garde aucun message ni aucune question posée sur Discord.** Le texte est oublié après la réponse.
 - Pour limiter les abus, ton identifiant Discord reste en mémoire environ 10 minutes. Il n'est pas écrit sur le disque.
 - Si tu refuses la lecture de tes messages, ton identifiant est gardé pour respecter ton choix.
 
 ## Refuser
 Utilise la commande `/aide-lecture` et choisis « Ne lis pas mes messages ». Tu peux changer d'avis quand tu veux. Le bot te répondra encore si tu utilises `/aide` ou si tu le mentionnes.
 
-## Une question, ou un texte à supprimer ?
-Demande au staff sur le serveur : https://discord.gg/SbmcY64fze. Les questions sont gardées sans nom : indique le texte à supprimer.
+## Une question ?
+Demande au staff sur le serveur : https://discord.gg/SbmcY64fze.
 
 ---
 
@@ -47,13 +46,12 @@ Other messages are not processed.
 - Outside Discord, your question is not sent to anyone. It is not sold and not used to train any AI model.
 
 ## What is stored
-- A message the bot read without you addressing it is **never stored**.
-- If you address the bot and the FAQ has no answer, the text of your question is stored to improve the FAQ, without your name or ID. Links, e-mail addresses and IP addresses are removed.
+- **The bot does not store any message or question from Discord.** The text is discarded after the reply.
 - To limit abuse, your Discord ID stays in memory for about 10 minutes. It is not written to disk.
 - If you opt out, your ID is stored so that we can respect your choice.
 
 ## Opting out
 Use the `/aide-lecture` command and choose « Ne lis pas mes messages ». You can change your mind at any time. The bot still answers when you use `/aide` or mention it.
 
-## Questions or deletion requests
-Ask the staff on the server: https://discord.gg/SbmcY64fze. Stored questions have no name attached: please quote the text to delete.
+## Questions
+Ask the staff on the server: https://discord.gg/SbmcY64fze.
