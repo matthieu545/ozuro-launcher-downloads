@@ -17,6 +17,7 @@ Les autres messages ne sont pas traités.
 
 ## Ce qui est gardé
 - **Le bot ne garde aucun message ni aucune question posée sur Discord.** Le texte est oublié après la réponse.
+- D'anciennes questions posées au bot avant le 26 décembre 2026, sans nom, peuvent encore se trouver sur l'ordinateur du développeur.
 - Pour limiter les abus, ton identifiant Discord reste en mémoire environ 10 minutes. Il n'est pas écrit sur le disque.
 - Si tu refuses la lecture de tes messages, ton identifiant est gardé pour respecter ton choix.
 
@@ -47,6 +48,7 @@ Other messages are not processed.
 
 ## What is stored
 - **The bot does not store any message or question from Discord.** The text is discarded after the reply.
+- Some older questions asked to the bot before December 26, 2026, without names, may still be on the developer's computer.
 - To limit abuse, your Discord ID stays in memory for about 10 minutes. It is not written to disk.
 - If you opt out, your ID is stored so that we can respect your choice.
 
